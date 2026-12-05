@@ -8,7 +8,7 @@ interface Task{
     description?:string;
     status:TaskStatus;
     priority:TaskPriority;
-    createdAt: Date
+    createdAt: Date;
 
 }
 

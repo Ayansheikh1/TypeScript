@@ -59,3 +59,26 @@ function getLength<T extends {length:number} >(value:T) : number{
 // - page: number
 // - limit: number
 // Test it with a User interface.
+
+
+interface User {
+    id:number;
+    name: string;
+}
+
+interface PaginatedResponse<T>{
+    data:T[];
+    total:number;
+    page:number;
+    limit: number;
+};
+
+const response:PaginatedResponse<User> = {
+    data:[{
+        id:1,
+        name:"Ayan"
+    }],
+    total:50,
+    page:10,
+    limit:50
+}
